@@ -2,7 +2,7 @@
 
 <img src="assets/hero.svg" width="100%" alt="Rupali Roy — Full Stack Web Developer"/>
 
-<img src="assets/code-portrait.svg" width="470" alt="Rupali Roy — portrait made entirely of code characters"/>
+<img src="assets/code-portrait.svg" width="545" alt="Rupali Roy — portrait made entirely of code characters"/>
 
 <img src="assets/roles.svg" width="100%" alt="Python and Django · JavaScript and React · REST APIs and Databases"/>
 
